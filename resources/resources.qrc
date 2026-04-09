@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="plasma/WallpaperPlusPlasmaMain.qml">../src/platform/plasma/WallpaperPlusPlasmaMain.qml</file>
+        <file alias="kwin/wallpaperplusfullscreenmonitor/metadata.json">../src/platform/kwin/wallpaperplusfullscreenmonitor/metadata.json</file>
+        <file alias="kwin/wallpaperplusfullscreenmonitor/main.js">../src/platform/kwin/wallpaperplusfullscreenmonitor/contents/code/main.js</file>
+    </qresource>
+</RCC>

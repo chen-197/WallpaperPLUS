@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "wallpaperplusfullscreenmonitor",
+        "Name": "WallpaperPLUS Fullscreen Monitor",
+        "Description": "Publishes active fullscreen window state for WallpaperPLUS",
+        "Icon": "preferences-system-windows-script-test",
+        "License": "MIT"
+    },
+    "X-Plasma-API": "javascript"
+}
